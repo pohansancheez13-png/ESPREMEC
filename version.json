@@ -1,0 +1,7 @@
+{
+  "version": "1.2.7",
+  "url": "https://raw.githubusercontent.com/pohansancheez13-png/ESPREMEC/main/espremec_v2.bin",
+  "slave_version": "1.2.7",
+  "slave_url": "https://raw.githubusercontent.com/pohansancheez13-png/ESPREMEC/main/espremec_slave.bin",
+  "notes": "Espremec Firmware Top v1.2.7 + Bottom v1.2.7"
+}
